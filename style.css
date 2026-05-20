@@ -1,0 +1,92 @@
+#head1,#head2{
+  
+ background-image: url('./hw\ image.webp');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: center;
+  
+
+ color: rgb(243, 240, 249);
+    text-align: center;
+}
+
+#body1{
+    background-color: brown;
+    
+}
+
+#top{
+    color: rgb(234, 174, 9);
+    font-size: 70px;
+}
+
+#middle{
+    font-size: 70px;
+}
+
+
+#bottom{
+    background-color: rgb(237, 32, 172);
+    color: blue;
+    width: 1000px;
+}
+
+
+#one{
+    font-size: 30px;
+    font-family: monospace;
+}
+
+
+#two{
+    font-size: 35px; color: rgb(231, 8, 146);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(38, 205, 224);
+}
+
+#first{
+    font-size: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing: 0.5ch;
+    font-weight: lighter;
+    background-color: rgb(248, 201, 14); width: 400px;
+    color: rgb(42, 12, 240);
+    text-align: center;
+}
+
+
+#second{
+    width: 100%;
+    background-color: black; color: rgb(240, 146, 24);
+    font-size: 30px; font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+
+#trird{
+    font-size: 30px; color: rgb(42, 165, 69);
+    text-align: center;
+    background-color: black;
+}
+#fourth{
+    font-size: 40px;
+    font-family: unset;
+    background-color: rgb(255, 136, 0);
+    color: rgb(247, 249, 249);
+}
+
+#fifth{
+    font-size: 30px; font-weight: bold; width: 300px;
+    background-color: rgb(235, 235, 242); color: rgb(192, 146, 7);
+    text-align: center; 
+    letter-spacing: 1.5mm; height: 0.5in;
+    
+
+}
+
+#sixth{
+    font-family: sans-serif; color: rgb(236, 8, 8);
+    font-size: 25px; 
+    background-color: blue;
+}
+
